@@ -31,4 +31,9 @@
   <rect x="196" y="147" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
   <rect x="196" y="147" width="3.61" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="155" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">7</text>
+  <circle cx="24" cy="171" r="4" fill="#3572A5"/>
+  <text x="34" y="175" font-size="12" fill="#77909c">bayt-al-qaseed-dataset</text>
+  <rect x="196" y="167" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="167" width="1.55" height="10" rx="3" fill="#40c463"/>
+  <text x="334" y="175" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">3</text>
 </svg>

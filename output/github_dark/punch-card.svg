@@ -34,7 +34,7 @@
   <circle cx="90" cy="65" r="2.94" fill="#40c463"><title>Sun 04:00 — 2</title></circle>
   <circle cx="102" cy="65" r="3.60" fill="#40c463"><title>Sun 05:00 — 3</title></circle>
   <circle cx="114" cy="65" r="1" fill="#8b949e" fill-opacity="0.35"/>
-  <circle cx="126" cy="65" r="1" fill="#8b949e" fill-opacity="0.35"/>
+  <circle cx="126" cy="65" r="2.08" fill="#40c463"><title>Sun 07:00 — 1</title></circle>
   <circle cx="138" cy="65" r="1" fill="#8b949e" fill-opacity="0.35"/>
   <circle cx="150" cy="65" r="1" fill="#8b949e" fill-opacity="0.35"/>
   <circle cx="162" cy="65" r="1" fill="#8b949e" fill-opacity="0.35"/>

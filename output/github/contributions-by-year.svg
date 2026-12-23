@@ -2,16 +2,16 @@
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#ffffff" stroke="#e4e2e2" stroke-opacity="1.00"/>
   <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Contributions by Year</text>
   <line x1="20" y1="155" x2="320" y2="155" stroke="#586069"/>
-  <rect x="20.00" y="154.85" width="73.50" height="0.15" rx="2" fill="#95dea9"><title>2023 — 1 contributions</title></rect>
-  <text x="56.75" y="151.85" font-size="10" fill="#586069" text-anchor="middle">1</text>
+  <rect x="20.00" y="154.86" width="73.50" height="0.14" rx="2" fill="#95dea9"><title>2023 — 1 contributions</title></rect>
+  <text x="56.75" y="151.86" font-size="10" fill="#586069" text-anchor="middle">1</text>
   <text x="56.75" y="169" font-size="10" fill="#586069" text-anchor="middle">2023</text>
-  <rect x="95.50" y="151.66" width="73.50" height="3.34" rx="2" fill="#95dea9"><title>2024 — 23 contributions</title></rect>
-  <text x="132.25" y="148.66" font-size="10" fill="#586069" text-anchor="middle">23</text>
+  <rect x="95.50" y="151.67" width="73.50" height="3.33" rx="2" fill="#95dea9"><title>2024 — 23 contributions</title></rect>
+  <text x="132.25" y="148.67" font-size="10" fill="#586069" text-anchor="middle">23</text>
   <text x="132.25" y="169" font-size="10" fill="#586069" text-anchor="middle">2024</text>
-  <rect x="171.00" y="108.42" width="73.50" height="46.58" rx="2" fill="#95dea9"><title>2025 — 321 contributions</title></rect>
-  <text x="207.75" y="105.42" font-size="10" fill="#586069" text-anchor="middle">321</text>
+  <rect x="171.00" y="108.48" width="73.50" height="46.52" rx="2" fill="#95dea9"><title>2025 — 321 contributions</title></rect>
+  <text x="207.75" y="105.48" font-size="10" fill="#586069" text-anchor="middle">321</text>
   <text x="207.75" y="169" font-size="10" fill="#586069" text-anchor="middle">2025</text>
-  <rect x="246.50" y="45.00" width="73.50" height="110.00" rx="2" fill="#40c463"><title>2026 — 758 contributions</title></rect>
-  <text x="283.25" y="42.00" font-size="10" fill="#586069" text-anchor="middle">758</text>
+  <rect x="246.50" y="45.00" width="73.50" height="110.00" rx="2" fill="#40c463"><title>2026 — 759 contributions</title></rect>
+  <text x="283.25" y="42.00" font-size="10" fill="#586069" text-anchor="middle">759</text>
   <text x="283.25" y="169" font-size="10" fill="#586069" text-anchor="middle">2026</text>
 </svg>

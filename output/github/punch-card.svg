@@ -139,10 +139,10 @@
   <circle cx="150" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="162" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="174" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
-  <circle cx="186" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
+  <circle cx="186" cy="133" r="2.08" fill="#40c463"><title>Thu 12:00 — 1</title></circle>
   <circle cx="198" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="210" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
-  <circle cx="222" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
+  <circle cx="222" cy="133" r="2.94" fill="#40c463"><title>Thu 15:00 — 2</title></circle>
   <circle cx="234" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="246" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="258" cy="133" r="1" fill="#586069" fill-opacity="0.35"/>
@@ -156,7 +156,7 @@
   <circle cx="54" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="66" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="78" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
-  <circle cx="90" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
+  <circle cx="90" cy="150" r="2.08" fill="#40c463"><title>Fri 04:00 — 1</title></circle>
   <circle cx="102" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="114" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="126" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>

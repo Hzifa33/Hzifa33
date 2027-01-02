@@ -17,7 +17,7 @@
   <line x1="31" y1="45" x2="35" y2="45" stroke="#8b949e"/>
   <text x="29" y="48" font-size="10" fill="#8b949e" text-anchor="end">30</text>
   <line x1="35" y1="155" x2="325" y2="155" stroke="#8b949e"/>
-  <rect x="35.00" y="85.33" width="36.29" height="69.67" rx="2" fill="#297340"><title>Sat — 19 commits</title></rect>
+  <rect x="35.00" y="48.67" width="36.29" height="106.33" rx="2" fill="#40c463"><title>Sat — 29 commits</title></rect>
   <text x="53.14" y="169" font-size="10" fill="#8b949e" text-anchor="middle">Sat</text>
   <rect x="77.29" y="67.00" width="36.29" height="88.00" rx="2" fill="#297340"><title>Sun — 24 commits</title></rect>
   <text x="95.43" y="169" font-size="10" fill="#8b949e" text-anchor="middle">Sun</text>
@@ -27,7 +27,7 @@
   <text x="180.00" y="169" font-size="10" fill="#8b949e" text-anchor="middle">Tue</text>
   <rect x="204.14" y="140.33" width="36.29" height="14.67" rx="2" fill="#297340"><title>Wed — 4 commits</title></rect>
   <text x="222.29" y="169" font-size="10" fill="#8b949e" text-anchor="middle">Wed</text>
-  <rect x="246.43" y="56.00" width="36.29" height="99.00" rx="2" fill="#40c463"><title>Thu — 27 commits</title></rect>
+  <rect x="246.43" y="56.00" width="36.29" height="99.00" rx="2" fill="#297340"><title>Thu — 27 commits</title></rect>
   <text x="264.57" y="169" font-size="10" fill="#8b949e" text-anchor="middle">Thu</text>
   <rect x="288.71" y="129.33" width="36.29" height="25.67" rx="2" fill="#297340"><title>Fri — 7 commits</title></rect>
   <text x="306.86" y="169" font-size="10" fill="#8b949e" text-anchor="middle">Fri</text>
